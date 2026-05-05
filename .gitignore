@@ -1,0 +1,13 @@
+# Ignorar configuraciones del editor de código
+.vscode/
+.idea/
+
+# ¡SÚPER IMPORTANTE! Ignorar la base de datos local
+data/
+*.db
+*.mv.db
+*.trace.db
+
+# Archivos del sistema operativo (Mac/Windows)
+.DS_Store
+Thumbs.db
